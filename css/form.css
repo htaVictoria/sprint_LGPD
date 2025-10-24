@@ -1,16 +1,17 @@
 .fordform {
     display: block;
-    width: 300px;
+    width: 380px;
     border: 1px solid #cccccc;
     border-radius: 10px;
     height: 26px;
     margin: 8px;
     font-size: 13px;
     padding: 5px;
+
 }
 
 select.fordform {
-    width: 310px;
+    width: 390px;
     height: 36px;
     color: #807d7d;
 }
@@ -27,13 +28,16 @@ main div {
     display: inline-block;
     vertical-align: top;
     text-align: left;
-    padding-top: 30px;
-    padding-bottom: 30px;
+    padding-top: 0px;
+    padding-bottom: 5px;
 }
 
 .forms {
     display: block;
     text-align: center;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+
 }
 
 h2 {
@@ -51,4 +55,17 @@ button {
 
 .titulo {
     margin-left: 8px;
+}
+
+#termos{
+    display: flex;
+    flex-direction: column;
+    padding: 0px;
+
+}
+
+#texto{
+    width: 385px;
+    padding: 5px;
+    color: #807d7d;
 }

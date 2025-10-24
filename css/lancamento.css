@@ -1,4 +1,13 @@
 
+
+#video{
+    width: 100%;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    background-color: black;
+    align-self: flex-start;
+}
+
 ul.modelcars {
     display: block;
     text-align: center;
@@ -69,17 +78,21 @@ table {
 div#compare {
     position: absolute;
     display: none;
-    width: 50vw;
+    box-sizing: content-box;
+    width: 50%;
     max-width: 800px;
     min-width: 400px;
-    height: 80vh;
+    height: 100vh;
     max-height: 700px;
     min-height: 350px;
     background: #fff;
     top: calc(100vh - 80%);
     left: 25vw;
     border-radius: 10px;
-    padding: 10px;
+    padding: 3rem;
+    padding-bottom: 5rem;
     -webkit-box-shadow: 1px 1px 6px 0px rgb(0 0 0 / 34%);
     box-shadow: 1px 1px 6px 0px rgb(0 0 0 / 34%);
+    
 }
+
