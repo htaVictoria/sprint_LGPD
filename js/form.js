@@ -30,3 +30,16 @@ function Post(form) {
     return false;
 }
 
+function desbloquear(check){
+
+    const botao = document.getElementById("botao")
+
+    if (check.checked){
+        botao.disabled = false
+        botao.classList.remove("off")
+    } else{
+        botao.disabled = true
+        botao.classList.toggle("off")
+    }
+}
+
